@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="SOCIAX">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="0.55" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E0F2FE"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <!-- Le S est dessiné par deux bulles de discussion qui s'emboîtent : l'une regarde vers la droite, l'autre vers la gauche -->
+  <path d="M356 150c-24-26-62-40-102-40-58 0-104 30-104 76 0 40 30 62 84 74l50 11c30 7 42 16 42 31 0 20-24 34-60 34-36 0-66-14-86-38" fill="none" stroke="url(#s)" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- petites pointes de bulle aux deux extrémités -->
+  <path d="M356 150l34-6-14 36z" fill="#fff"/>
+  <path d="M150 362l-34 6 14-36z" fill="#fff"/>
+</svg>
